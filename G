@@ -1,0 +1,59 @@
+{
+  "project": {
+    "title": "COD Chaos - The New Teammate",
+    "duration": "60 seconds",
+    "style": "Cinematic, colorful, humorous, fast-paced",
+    "aspect_ratio": "9:16",
+    "character": {
+      "name": "Nova",
+      "description": "A confident, energetic gamer with a colorful gaming headset, hoodie, and LED-lit gaming room. She has expressive facial animations and a quick sense of humor."
+    }
+  },
+  "scenes": [
+    {
+      "scene": 1,
+      "time": "0:00-0:05",
+      "camera": "Slow zoom toward Nova sitting at her gaming setup.",
+      "visual": "RGB lights glow around dual monitors. Controller and keyboard on desk. Gameplay loads.",
+      "audio": "Keyboard clicks, game menu sounds, upbeat electronic music fades in.",
+      "dialogue": "Nova: 'Alright... let's see if we get teammates who actually know the objective today.'",
+      "transition": "Quick glitch effect."
+    },
+    {
+      "scene": 2,
+      "time": "0:05-0:15",
+      "camera": "Cut between gameplay and Nova's facecam.",
+      "visual": "Her team rushes in different directions while she heads toward the objective.",
+      "audio": "Footsteps, radio chatter, distant explosions.",
+      "dialogue": "Nova: 'Guys... the objective isn't decorative. We actually have to capture it!'",
+      "caption": "TEAMWORK... PLEASE 😂"
+    },
+    {
+      "scene": 3,
+      "time": "0:15-0:30",
+      "camera": "Fast cuts synced with eliminations.",
+      "visual": "Nova wins a close fight, then barely escapes another.",
+      "audio": "Crowd cheer sound effect layered with gameplay.",
+      "dialogue": "Nova: 'Okay... that was clean. Somebody clip that before I mess up the next one.'",
+      "effects": "Small comic-style 'BOOM!' graphics."
+    },
+    {
+      "scene": 4,
+      "time": "0:30-0:45",
+      "camera": "Facecam shakes slightly as an unexpected event happens.",
+      "visual": "A teammate accidentally blocks her path.",
+      "audio": "Record scratch.",
+      "dialogue": "Nova: 'You just became the final boss... and you're on my team!'",
+      "caption": "Friendly Fire... emotionally."
+    },
+    {
+      "scene": 5,
+      "time": "0:45-1:00",
+      "camera": "Slow pull-back while victory screen appears.",
+      "visual": "Nova laughs and gives a thumbs up.",
+      "audio": "Victory music.",
+      "dialogue": "Nova: 'GG! If you laughed, hit subscribe. Tomorrow... we're attempting ranked. Wish me luck.'",
+      "end_screen": "Subscribe • New Gaming Shorts Every Week"
+    }
+  ]
+}
